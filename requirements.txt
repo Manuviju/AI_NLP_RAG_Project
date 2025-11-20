@@ -1,0 +1,14 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pydantic==1.10.12
+boto3==1.28.30
+pillow==10.1.0
+pytesseract==0.3.10
+pdf2image==1.16.3
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+openai==1.0.0
+torch>=1.12.0
+python-multipart==0.0.6
+aiofiles==23.1.0
+numpy==1.26.4
